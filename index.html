@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevJobs – Tech Job Board</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>DevJobs</h1>
+
+    <div class="search-bar">
+      <input type="search" placeholder="Search jobs, skills..." aria-label="Search jobs">
+    </div>
+
+    <nav>
+      <a href="#">Post a Job</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- FILTER SIDEBAR -->
+    <aside>
+      <h2>Filters</h2>
+
+      <div class="filter-group">
+        <h3>Role</h3>
+        <label><input type="checkbox"> Frontend Developer</label>
+        <label><input type="checkbox"> Backend Developer</label>
+        <label><input type="checkbox"> Full Stack Developer</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Tech Stack</h3>
+        <label><input type="checkbox"> HTML</label>
+        <label><input type="checkbox"> CSS</label>
+        <label><input type="checkbox"> JavaScript</label>
+        <label><input type="checkbox"> React</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Location</h3>
+        <label><input type="checkbox"> Remote</label>
+        <label><input type="checkbox"> India</label>
+        <label><input type="checkbox"> USA</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Experience</h3>
+        <label><input type="checkbox"> Fresher</label>
+        <label><input type="checkbox"> 1–3 Years</label>
+        <label><input type="checkbox"> 3+ Years</label>
+      </div>
+    </aside>
+
+    <!-- JOB CARDS -->
+    <section class="jobs">
+
+      <article class="job-card">
+        <div class="job-info">
+          <h3>Frontend Developer</h3>
+          <p>TechNova • Remote</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+        <button class="apply-btn">Apply</button>
+      </article>
+
+      <article class="job-card">
+        <div class="job-info">
+          <h3>Backend Developer</h3>
+          <p>CloudWorks • India</p>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+        <button class="apply-btn">Apply</button>
+      </article>
+
+      <article class="job-card">
+        <div class="job-info">
+          <h3>Full Stack Engineer</h3>
+          <p>InnovateX • USA</p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <button class="apply-btn">Apply</button>
+      </article>
+
+    </section>
+
+  </main>
+</body>
+</html>

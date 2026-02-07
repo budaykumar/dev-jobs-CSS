@@ -1,0 +1,189 @@
+ :root {
+      --primary: #0a2540;
+      --secondary: #1f7a5f;
+      --bg: #f4f7fb;
+      --card-bg: #ffffff;
+      --text-dark: #1a1a1a;
+      --text-light: #6b7280;
+      --border: #e5e7eb;
+    }
+
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text-dark);
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+      outline: none;
+    }
+
+    .search-bar input {
+      padding: 0.6rem 0.8rem;
+      border-radius: 6px;
+      border: none;
+      min-width: 220px;
+    }
+
+    .search-bar input:focus {
+      outline: 2px solid var(--secondary);
+    }
+
+    /* ---------- LAYOUT ---------- */
+    main {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 1.5rem;
+      padding: 1.5rem 2rem;
+    }
+
+    /* ---------- FILTER SIDEBAR ---------- */
+    aside {
+      background: var(--card-bg);
+      padding: 1.2rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      height: fit-content;
+    }
+
+    aside h2 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-group {
+      margin-bottom: 1.2rem;
+    }
+
+    .filter-group h3 {
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-light);
+    }
+
+    .filter-group label {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .filter-group input {
+      margin-right: 0.4rem;
+      accent-color: var(--secondary);
+    }
+
+    .filter-group label:hover {
+      color: var(--secondary);
+    }
+
+    /* ---------- JOB CARDS ---------- */
+    section.jobs {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    article.job-card {
+      background: var(--card-bg);
+      padding: 1.2rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    article.job-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .job-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .job-info p {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      margin-bottom: 0.6rem;
+    }
+
+    /* ---------- TAGS ---------- */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      background: #e6f4ef;
+      color: var(--secondary);
+      padding: 0.25rem 0.55rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    /* ---------- APPLY BUTTON ---------- */
+    .apply-btn {
+      align-self: flex-start;
+      padding: 0.5rem 1rem;
+      background: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .apply-btn:hover,
+    .apply-btn:focus {
+      background: #16614a;
+      outline: none;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        order: 2;
+      }
+    }
